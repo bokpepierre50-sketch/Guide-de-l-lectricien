@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Module 3 : L'Inverseur de Source Automatique (ATS)</title>
+    <style>
+        body { font-family: 'Segoe UI', sans-serif; line-height: 1.6; color: #333; max-width: 900px; margin: auto; padding: 20px; background-color: #f0f2f5; }
+        .tech-box { background: white; padding: 25px; border-radius: 15px; border-left: 8px solid #004a99; box-shadow: 0 4px 15px rgba(0,0,0,0.1); margin-bottom: 30px; }
+        h1 { color: #004a99; text-align: center; background: white; padding: 20px; border-radius: 10px; }
+        h2 { color: #004a99; border-bottom: 2px solid #eee; padding-bottom: 10px; }
+        .danger { color: #721c24; background-color: #f8d7da; border: 1px solid #f5c6cb; padding: 15px; border-radius: 8px; margin: 10px 0; }
+        .schema-description { background: #e9ecef; padding: 15px; border-radius: 8px; font-style: italic; }
+    </style>
+</head>
+<body>
+
+    <h1>Module 3 : Automatisation & Inverseurs</h1>
+
+    <div class="tech-box">
+        <h2>1. Pourquoi un Automatisme ?</h2>
+        <p>L'objectif de l'ATS (Automatic Transfer Switch) est de détecter la perte du réseau SBEE et de basculer sur le groupe électrogène sans intervention humaine, puis de revenir sur la SBEE dès que celle-ci est rétablie.</p>
+    </div>
+
+    
+
+    <div class="tech-box">
+        <h2>2. Les Composants Clés</h2>
+        <ul>
+            <li><strong>Deux Contacteurs :</strong> Un pour la SBEE, un pour le Groupe.</li>
+            <li><strong>Le Verrouillage Mécanique :</strong> Un accessoire physique qui empêche les deux contacteurs de se fermer en même temps.</li>
+            <li><strong>Le Verrouillage Électrique :</strong> Un câblage croisé via les contacts NC (Normalement Fermés) pour une double sécurité.</li>
+            <li><strong>Relais de Phase :</strong> Pour surveiller si la tension SBEE est correcte avant de basculer.</li>
+        </ul>
+    </div>
+
+    <div class="danger">
+        <strong>⚠️ Règle de Sécurité Absolue :</strong> Le verrouillage mécanique et électrique est obligatoire. Si les deux sources se rencontrent, vous provoquez un court-circuit violent et détruisez le groupe électrogène !
+    </div>
+
+    <div class="tech-box">
+        <h2>3. Fonctionnement de la Logique</h2>
+        <p class="schema-description">
+            1. La SBEE coupe -> Le relais de tension tombe.<br>
+            2. Temporisation (pour éviter les micro-coupures).<br>
+            3. Fermeture du contacteur "Groupe".<br>
+            4. Au retour SBEE -> Ouverture "Groupe", puis fermeture "SBEE".
+        </p>
+    </div>
+
+    
+
+    <center>
+        <a href="module2.html" style="color: #004a99;">⬅ Précédent (Schémas)</a> | 
+        <a href="index.html" style="color: #004a99; font-weight: bold;">Menu Principal</a>
+    </center>
+
+</body>
+</html>

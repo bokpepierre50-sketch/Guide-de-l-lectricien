@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Module 4 : Dimensionnement et Protection</title>
+    <style>
+        body { font-family: 'Segoe UI', sans-serif; line-height: 1.6; color: #333; max-width: 900px; margin: auto; padding: 20px; background-color: #fdfdfd; }
+        .calcul-card { background: white; padding: 25px; border-radius: 15px; border-top: 8px solid #27ae60; box-shadow: 0 4px 15px rgba(0,0,0,0.1); margin-bottom: 30px; }
+        h1 { color: #27ae60; text-align: center; border: 2px solid #27ae60; padding: 10px; border-radius: 10px; }
+        h2 { color: #2c3e50; border-bottom: 2px solid #27ae60; }
+        .table-dimension { width: 100%; border-collapse: collapse; margin-top: 20px; }
+        .table-dimension th, .table-dimension td { border: 1px solid #ddd; padding: 12px; text-align: center; }
+        .table-dimension th { background-color: #27ae60; color: white; }
+        .important { color: #e74c3c; font-weight: bold; text-decoration: underline; }
+    </style>
+</head>
+<body>
+
+    <h1>Module 4 : Dimensionnement des Câbles & Disjoncteurs</h1>
+
+    <div class="calcul-card">
+        <h2>1. Pourquoi dimensionner correctement ?</h2>
+        <p>Si le câble est trop petit pour le courant qui le traverse, il va chauffer (effet Joule). Cette chaleur fait fondre l'isolant et provoque un <span class="important">court-circuit ou un incendie</span>.</p>
+    </div>
+
+    <div class="calcul-card">
+        <h2>2. Tableau de correspondance (Norme NFC 15-100)</h2>
+        <p>Voici les valeurs standards pour une installation domestique sécurisée :</p>
+        <table class="table-dimension">
+            <tr>
+                <th>Circuit</th>
+                <th>Section du câble (mm²)</th>
+                <th>Disjoncteur (Max)</th>
+            </tr>
+            <tr>
+                <td>Éclairage (Lumières)</td>
+                <td>1,5 mm²</td>
+                <td>16 A</td>
+            </tr>
+            <tr>
+                <td>Prises de courant (8 max)</td>
+                <td>2,5 mm²</td>
+                <td>20 A</td>
+            </tr>
+            <tr>
+                <td>Climatisation / Cuisine</td>
+                <td>2,5 mm² ou 4 mm²</td>
+                <td>20 A ou 25 A</td>
+            </tr>
+            <tr>
+                <td>Chauffe-eau électrique</td>
+                <td>2,5 mm²</td>
+                <td>20 A</td>
+            </tr>
+        </table>
+    </div>
+
+    
+
+    <div class="calcul-card">
+        <h2>3. Cas du Groupe Électrogène</h2>
+        <p>Pour ton projet de groupe électrogène, la section du câble entre le groupe et l'inverseur dépend de la puissance (kVA) du groupe.</p>
+        <p><strong>Astuce :</strong> Toujours prendre une marge de sécurité de 20% pour éviter la chute de tension si la distance est longue.</p>
+    </div>
+
+    
+
+    <center>
+        <a href="module3.html" style="color: #27ae60;">⬅ Précédent (ATS)</a> | 
+        <a href="index.html" style="color: #004a99; font-weight: bold;">Menu Principal</a>
+    </center>
+
+</body>
+</html>

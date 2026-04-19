@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Module 2 : Schémas et Installations</title>
+    <style>
+        body { font-family: 'Segoe UI', sans-serif; line-height: 1.6; color: #333; max-width: 900px; margin: auto; padding: 20px; background-color: #e8eff1; }
+        .fiche-technique { background: white; padding: 25px; border-radius: 15px; border-top: 8px solid #d35400; box-shadow: 0 4px 15px rgba(0,0,0,0.1); margin-bottom: 30px; }
+        h1 { color: #004a99; text-align: center; }
+        h2 { color: #2c3e50; background: #ecf0f1; padding: 10px; border-radius: 5px; }
+        .symbole-table { width: 100%; border-collapse: collapse; margin: 20px 0; }
+        .symbole-table th, .symbole-table td { border: 1px solid #ddd; padding: 12px; text-align: left; }
+        .symbole-table th { background-color: #004a99; color: white; }
+    </style>
+</head>
+<body>
+
+    <h1>Module 2 : Lecture de Schémas & Circuits de Base</h1>
+
+    <div class="fiche-technique">
+        <h2>1. Les Symboles Normalisés</h2>
+        <p>Avant de câbler, il faut savoir lire le plan. Voici les symboles que tu dessines souvent sur CADe_SIMU :</p>
+        <table class="symbole-table">
+            <tr>
+                <th>Composant</th>
+                <th>Rôle</th>
+            </tr>
+            <tr>
+                <td>F1 / Q1</td>
+                <td>Protection (Fusible ou Disjoncteur)</td>
+            </tr>
+            <tr>
+                <td>KM1</td>
+                <td>Contacteur (très important pour l'automatisation)</td>
+            </tr>
+            <tr>
+                <td>S1 / S2</td>
+                <td>Bouton poussoir ou interrupteur</td>
+            </tr>
+        </table>
+    </div>
+
+    [attachment_0](attachment)
+
+    <div class="fiche-technique">
+        <h2>2. Le Circuit Va-et-Vient</h2>
+        <p>C'est le circuit classique pour commander une lampe depuis deux endroits (exemple : les deux bouts d'un couloir).</p>
+        <ul>
+            <li><strong>Matériel :</strong> 2 interrupteurs va-et-vient, des fils de navette (souvent orange).</li>
+            <li><strong>Astuce :</strong> Toujours ramener la phase sur le premier interrupteur et le retour lampe sur le second.</li>
+        </ul>
+    </div>
+
+    [attachment_1](attachment)
+
+    <div class="fiche-technique">
+        <h2>3. L'Installation d'une Prise de Terre</h2>
+        <p>Au Bénin, avec l'humidité, une bonne terre est obligatoire pour la sécurité.</p>
+        <p>La résistance de la prise de terre doit être la plus basse possible (inférieure à 100 Ohms pour le résidentiel).</p>
+    </div>
+
+    <center>
+        <a href="module1.html" style="color: #d35400;">⬅ Précédent (Bases)</a> | 
+        <a href="index.html" style="color: #004a99; font-weight: bold;">Menu Principal</a>
+    </center>
+
+</body>
+</html>
